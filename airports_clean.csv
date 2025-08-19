@@ -1,0 +1,11 @@
+AirportID,Name,City,Country,IATA,ICAO,Latitude,Longitude,Altitude,Timezone,DST,Tz,Type,Source
+1,Goroka Airport,Goroka,Papua New Guinea,GKA,AYGA,-6.081689,145.391881,5282,10,U,Pacific/Port_Moresby,airport,OurAirports
+2,Madang Airport,Madang,Papua New Guinea,MAG,AYMD,-5.207083,145.7897,20,10,U,Pacific/Port_Moresby,airport,OurAirports
+3,Mount Hagen Kagamuga Airport,Mount Hagen,Papua New Guinea,HGU,AYMH,-5.826789,144.295861,5388,10,U,Pacific/Port_Moresby,airport,OurAirports
+4,Nadzab Airport,Nadzab,Papua New Guinea,LAE,AYNZ,-6.569828,146.726242,239,10,U,Pacific/Port_Moresby,airport,OurAirports
+5,Port Moresby Jacksons Intl,Port Moresby,Papua New Guinea,POM,AYPY,-9.443383,147.22005,146,10,U,Pacific/Port_Moresby,airport,OurAirports
+6,Sydney Kingsford Smith,Sydney,Australia,SYD,YSSY,-33.946111,151.177222,21,10,U,Australia/Sydney,airport,OurAirports
+7,Los Angeles International,Los Angeles,United States,LAX,KLAX,33.942536,-118.408075,125,-8,A,America/Los_Angeles,airport,OurAirports
+8,John F Kennedy International,New York,United States,JFK,KJFK,40.639751,-73.778925,13,-5,A,America/New_York,airport,OurAirports
+9,London Heathrow,London,United Kingdom,LHR,EGLL,51.4775,-0.461389,83,0,E,Europe/London,airport,OurAirports
+10,Frankfurt am Main International,Frankfurt,Germany,FRA,EDDF,50.033333,8.570556,364,1,E,Europe/Berlin,airport,OurAirports

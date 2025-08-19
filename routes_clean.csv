@@ -1,0 +1,11 @@
+Airline,AirlineID,SourceAirport,SourceAirportID,DestinationAirport,DestinationAirportID,Codeshare,Stops,Equipment
+QF,1,SYD,6,LAX,7,,0,744
+QF,1,SYD,6,JFK,8,,0,744
+UA,2,LAX,7,JFK,8,,0,752
+BA,3,LHR,9,JFK,8,,0,744
+LH,4,FRA,10,LHR,9,,0,321
+PX,5,POM,5,SYD,6,,0,763
+PX,5,POM,5,HGU,3,,0,DH8
+PX,5,POM,5,LAE,4,,0,DH8
+PX,5,HGU,3,MAG,2,,0,DH8
+PX,5,LAE,4,MAG,2,,0,DH8
